@@ -1,0 +1,48 @@
+/* 2026-12-05: блок «Вашей заявкой занимается Александр Задорин» и лёгкие эффекты */
+.owner-section{padding-top:clamp(2.2rem,5vw,3.5rem);padding-bottom:clamp(1.2rem,3vw,2rem)}
+.owner-card{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(1.2rem,3.5vw,2.8rem);align-items:center;padding:clamp(1rem,2.4vw,1.8rem);border:1px solid #bfe0cf;border-radius:calc(var(--radius) + 6px);background:linear-gradient(120deg,#e7f6ee 0%,#f7fcf9 70%);box-shadow:0 14px 36px rgba(12,122,82,.10)}
+.owner-photo{margin:0;border-radius:var(--radius);overflow:hidden;background:linear-gradient(180deg,#eaf6f0 0%,#d8eee3 100%);border:1px solid #cfe6da;line-height:0;aspect-ratio:4/5;align-self:stretch;max-height:430px}
+.owner-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;mix-blend-mode:multiply}
+.owner-body .eyebrow{margin-bottom:.4rem}
+.owner-body h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.2}
+.owner-lead{margin:0 0 1rem;color:var(--text-muted);font-size:1.02rem;line-height:1.6;max-width:56ch}
+.owner-points{list-style:none;margin:0 0 1.3rem;padding:0;display:grid;gap:.55rem}
+.owner-points li{display:flex;align-items:flex-start;gap:.65rem;font-size:.98rem;line-height:1.45;color:var(--text)}
+.owner-points .ic{flex:none;width:20px;height:20px;margin-top:.1rem;color:var(--neon)}
+.owner-cta{display:flex;flex-wrap:wrap;gap:.6rem}
+.owner-card--compact{grid-template-columns:118px 1fr;gap:1.1rem;padding:1rem 1.2rem;align-items:center}
+.owner-card--compact .owner-photo{max-height:none;align-self:center;border-radius:18px}
+.owner-card--compact .owner-body h2{font-size:clamp(1.08rem,2.2vw,1.35rem);margin-bottom:.4rem}
+.owner-card--compact .owner-lead{font-size:.94rem;margin-bottom:.8rem}
+.owner-section--compact{padding-top:1.2rem;padding-bottom:.4rem}
+@media (width<=720px){
+  .owner-card{grid-template-columns:1fr;text-align:left}
+  .owner-photo{max-height:340px;aspect-ratio:auto;height:320px}
+  .owner-photo img{object-position:50% 18%}
+  .owner-cta .btn{flex:1 1 100%;justify-content:center}
+  .owner-card--compact{grid-template-columns:84px 1fr;gap:.8rem;padding:.9rem}
+  .owner-card--compact .owner-photo{height:auto;aspect-ratio:4/5;max-height:none}
+  .owner-card--compact .owner-lead{font-size:.9rem}
+}
+/* плавное появление при прокрутке: класс ставит скрипт, без скрипта всё видно */
+.fx-pre{opacity:0;transform:translateY(18px)}
+.fx-in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1);transition-delay:var(--fx-d,0ms)}
+/* мягкие эффекты при наведении */
+@media (hover:hover){
+  .doc-card,.svc-link,.benefit-card,.process-step,.service-card,.hero-price,.channel-btn,.owner-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+  .doc-card:hover,.svc-link:hover,.benefit-card:hover,.process-step:hover,.service-card:hover,.hero-price:hover,a.channel-btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(12,122,82,.14);border-color:#a9d4bf}
+  .owner-card:hover{box-shadow:0 18px 44px rgba(12,122,82,.15)}
+  .btn{transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(12,122,82,.18)}
+}
+/* лёгкий блик на главной кнопке */
+.hero-cta .btn-primary,.article-cta-actions .btn-primary,.owner-cta .btn-primary,.dec-banner-cta .btn-primary{position:relative;overflow:hidden;isolation:isolate}
+.hero-cta .btn-primary::after,.article-cta-actions .btn-primary::after,.owner-cta .btn-primary::after,.dec-banner-cta .btn-primary::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-20deg);animation:cta-glint 6s ease-in-out 2s infinite;pointer-events:none;z-index:-1}
+@keyframes cta-glint{0%,70%{left:-60%}100%{left:130%}}
+.hero-price .val .fx-num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){
+  .fx-pre{opacity:1;transform:none}.fx-in{transition:none}
+  .hero-cta .btn-primary::after,.article-cta-actions .btn-primary::after,.owner-cta .btn-primary::after,.dec-banner-cta .btn-primary::after{animation:none;display:none}
+  .doc-card:hover,.svc-link:hover,.benefit-card:hover,.process-step:hover,.service-card:hover,.hero-price:hover,a.channel-btn:hover,.btn:hover{transform:none}
+}
+@media (width<=720px){.owner-card--compact .owner-photo{align-self:start}}
