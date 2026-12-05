@@ -38,3 +38,4 @@
 .prose a.btn{text-decoration:none}
 .prose a.btn-primary,.prose a.btn-tg{color:#fff}
 .prose a.btn-secondary{color:var(--text)}
+.promo-bar[hidden]{display:none!important}
