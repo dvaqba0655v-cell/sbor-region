@@ -1,1 +1,69 @@
-[]
+[
+ {
+  "src": "/assets/gallery/vyvoz-iz-uchrezhdeniya.svg",
+  "alt": "Вывоз оргтехники из учреждения: два грузовика у входа, техника на тележке",
+  "width": 1200,
+  "height": 900
+ },
+ {
+  "src": "/assets/gallery/pogruzka-gruzovik.svg",
+  "alt": "Грузовик, загруженный списанными системными блоками и мониторами",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "src": "/assets/gallery/telestudiya-tolyatti.svg",
+  "alt": "Вывоз оборудования с телеканала «Тольятти 24»",
+  "width": 1200,
+  "height": 900,
+  "caption": "Вывоз оборудования с телеканала «Тольятти 24»"
+ },
+ {
+  "src": "/assets/gallery/gruzovik-kompyutery.svg",
+  "alt": "Грузовик с системными блоками и сетевым оборудованием, готовый к вывозу",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "src": "/assets/gallery/uchrezhdenie-sistemniki.svg",
+  "alt": "Списанные системные блоки и мониторы, подготовленные к вывозу в помещении учреждения",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "src": "/assets/gallery/sklad-monitory.svg",
+  "alt": "Склад: мониторы, принтеры и серверное оборудование на утилизацию",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "src": "/assets/gallery/gruzovik-printery.svg",
+  "alt": "Принтеры и МФУ в кузове грузовика при вывозе из учреждения",
+  "width": 1098,
+  "height": 1200
+ },
+ {
+  "src": "/assets/gallery/uchrezhdenie-stellazhi.svg",
+  "alt": "Техника на стеллажах в помещении учреждения перед списанием",
+  "width": 1200,
+  "height": 1048
+ },
+ {
+  "src": "/assets/gallery/sklad-sistemniki.svg",
+  "alt": "Склад: системные блоки и серверное оборудование на утилизацию",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "src": "/assets/gallery/furgon-zagruzhen.svg",
+  "alt": "Фургон, загруженный оргтехникой для утилизации",
+  "width": 900,
+  "height": 1200
+ },
+ {
+  "src": "/assets/gallery/sklad-printery.svg",
+  "alt": "Склад: принтеры и МФУ, собранные для утилизации",
+  "width": 1050,
+  "height": 1200
+ }
+]

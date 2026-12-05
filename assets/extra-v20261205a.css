@@ -17,10 +17,23 @@
 @media (width<=720px){.footer-services ul{grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none}}
 .svc-geo{margin:1.1rem 0 0;color:var(--text-muted);font-size:.95rem;line-height:1.6}
 .svc-geo a{color:var(--cyan);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem;margin-top:1.2rem}
-.gallery-grid a{display:block;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--glass-border);background:#fff}
-.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .35s}
+.gallery-grid{columns:3 250px;column-gap:.85rem;margin-top:1.4rem}
+.gallery-grid a{display:block;break-inside:avoid;margin:0 0 .85rem;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--glass-border);background:#fff;box-shadow:0 6px 18px rgba(20,40,30,.08)}
+.gallery-grid img{width:100%;height:auto;display:block;transition:transform .35s}
 .gallery-grid a:hover img{transform:scale(1.03)}
+.gal-cap{display:block;padding:.5rem .7rem;font-size:.84rem;line-height:1.35;color:var(--text-muted);background:#fff}
+.svc-photos figcaption{padding:.4rem .6rem;font-size:.8rem;line-height:1.3;color:var(--text-muted)}
+.step-photo{margin:.9rem 0 0;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--glass-border)}
+.step-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.svc-photos{display:grid;align-items:start;gap:.7rem;margin:1.2rem 0 1.6rem}
+.svc-photos-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.svc-photos-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.svc-photos-1{grid-template-columns:minmax(0,420px)}
+.svc-photos figure{margin:0;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--glass-border);background:#fff}
+.svc-photos a{display:block}
+.svc-photos img{display:block;width:100%;height:auto}
+.svc-photos-3 img,.svc-photos-2 img{height:auto;aspect-ratio:1/1;object-fit:cover}
+@media (width<=560px){.svc-photos-3{grid-template-columns:repeat(2,minmax(0,1fr))}.svc-photos-3 figure:first-child{grid-column:1/-1}.svc-photos-3 figure:first-child img{aspect-ratio:4/3}.gallery-grid{columns:2 140px;column-gap:.6rem}.gallery-grid a{margin-bottom:.6rem}}
 #gallery[hidden]{display:none}
 .prose a.btn{text-decoration:none}
 .prose a.btn-primary,.prose a.btn-tg{color:#fff}
