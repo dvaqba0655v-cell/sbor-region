@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sbor-region.ru/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sbor-region.ru/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://sbor-region.ru/spisanie-orgtehniki/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sbor-region.ru/utilizaciya-kompyuterov/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sbor-region.ru/akt-tehnicheskogo-sostoyaniya/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -11,5 +11,22 @@
   <url><loc>https://sbor-region.ru/stati/akt-tehnicheskogo-sostoyaniya-dlya-spisaniya/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sbor-region.ru/stati/spisanie-orgtehniki-po-44-fz-i-223-fz/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sbor-region.ru/stati/utilizaciya-kondicionerov-i-mebeli-v-uchrezhdenii/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/uslugi/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-printerov-i-mfu/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-kartridzhej/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-monitorov/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-serverov-i-setevogo-oborudovaniya/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-noutbukov/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-holodilnikov-i-bytovoj-tehniki/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-medicinskogo-oborudovaniya/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/spisanie-osnovnyh-sredstv/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/spisanie-tehniki-dlya-shkol-i-detskih-sadov/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/spisanie-tehniki-dlya-bolnic-i-poliklinik/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/spisanie-tehniki-dlya-administracij/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/spisanie-tehniki-dlya-vuzov-i-kolledzhej/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-orgtehniki-tolyatti/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-orgtehniki-syzran/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-orgtehniki-novokujbyshevsk/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sbor-region.ru/utilizaciya-orgtehniki-chapaevsk/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sbor-region.ru/privacy.html</loc><lastmod>2026-11-19</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>

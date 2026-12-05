@@ -1,0 +1,27 @@
+/* 2026-12-05: декабрьский блок, «Услуги» в подвале, галерея, посадочные страницы */
+.dec-banner{padding:1.1rem 0 0;position:relative;z-index:2}
+.dec-banner[hidden]{display:none!important}
+.dec-banner-inner{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;padding:1.05rem 1.3rem;border:1px solid #bfe0cf;border-radius:var(--radius);background:linear-gradient(120deg,#e7f6ee 0%,#f4fbf7 100%);box-shadow:0 8px 24px rgba(12,122,82,.10)}
+.dec-banner-ic{flex:none;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--neon);color:#fff}
+.dec-banner-ic .ic{width:24px;height:24px}
+.dec-banner-text{flex:1 1 320px;min-width:0}
+.dec-banner-eyebrow{margin:0 0 .15rem;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan)}
+.dec-banner h2{margin:0;font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.3;font-weight:700}
+.dec-banner-cta{display:flex;flex-wrap:wrap;gap:.6rem}
+@media (width<=720px){.dec-banner-inner{padding:1rem}.dec-banner-cta{width:100%;flex-direction:column}.dec-banner-cta .btn{width:100%;justify-content:center}}
+.footer-services{flex:1 1 440px;max-width:680px}
+.footer-services strong{display:block;margin-bottom:.45rem;color:var(--text);font-size:.95rem}
+.footer-services ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(12,auto);gap:.3rem 1.4rem;margin:0;padding:0;list-style:none}
+.footer-services a{color:var(--text-muted);font-size:.86rem;line-height:1.35;text-decoration:none}
+.footer-services a:hover{color:var(--cyan);text-decoration:underline}
+@media (width<=720px){.footer-services ul{grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none}}
+.svc-geo{margin:1.1rem 0 0;color:var(--text-muted);font-size:.95rem;line-height:1.6}
+.svc-geo a{color:var(--cyan);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem;margin-top:1.2rem}
+.gallery-grid a{display:block;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--glass-border);background:#fff}
+.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .35s}
+.gallery-grid a:hover img{transform:scale(1.03)}
+#gallery[hidden]{display:none}
+.prose a.btn{text-decoration:none}
+.prose a.btn-primary,.prose a.btn-tg{color:#fff}
+.prose a.btn-secondary{color:var(--text)}
