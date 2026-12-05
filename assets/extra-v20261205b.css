@@ -1,27 +1,35 @@
 /* 2026-12-05: блок «Вашей заявкой занимается Александр» и лёгкие эффекты */
 .owner-section{padding-top:clamp(2.2rem,5vw,3.5rem);padding-bottom:clamp(1.2rem,3vw,2rem)}
-.owner-card{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(1.2rem,3.5vw,2.8rem);align-items:center;padding:clamp(1rem,2.4vw,1.8rem);border:1px solid #bfe0cf;border-radius:calc(var(--radius) + 6px);background:linear-gradient(120deg,#e7f6ee 0%,#f7fcf9 70%);box-shadow:0 14px 36px rgba(12,122,82,.10)}
-.owner-photo{margin:0;border-radius:var(--radius);overflow:hidden;background:linear-gradient(180deg,#eaf6f0 0%,#d8eee3 100%);border:1px solid #cfe6da;line-height:0;aspect-ratio:4/5;align-self:stretch;max-height:430px}
+.owner-card{display:grid;grid-template-columns:minmax(230px,330px) 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(1.1rem,2.6vw,2rem);border-radius:14px;color:#fff;background:linear-gradient(135deg,#17261f 0%,#0f1d17 100%);border:1px solid #2c4137;box-shadow:0 18px 40px rgba(10,24,18,.22)}
+.owner-photo{margin:0;border-radius:8px;overflow:hidden;line-height:0;aspect-ratio:4/5;align-self:stretch;max-height:430px;background:radial-gradient(120% 95% at 50% 38%,#f6f8f7 0%,#e4e9e6 62%,#c4cec8 100%);border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 0 40px rgba(20,40,30,.12)}
 .owner-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;mix-blend-mode:multiply}
-.owner-body .eyebrow{margin-bottom:.4rem}
-.owner-body h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.2}
-.owner-lead{margin:0 0 1rem;color:var(--text-muted);font-size:1.02rem;line-height:1.6;max-width:56ch}
-.owner-points{list-style:none;margin:0 0 1.3rem;padding:0;display:grid;gap:.55rem}
-.owner-points li{display:flex;align-items:flex-start;gap:.65rem;font-size:.98rem;line-height:1.45;color:var(--text)}
-.owner-points .ic{flex:none;width:20px;height:20px;margin-top:.1rem;color:var(--neon)}
+.owner-body h2{margin:0;color:#fff;font-weight:600;line-height:1.1}
+.owner-pre{display:block;margin-bottom:.45rem;font-family:var(--font-body);font-size:.82rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#9fd8bd}
+.owner-name{display:block;font-size:clamp(2.1rem,5vw,3.3rem);letter-spacing:-.01em}
+.owner-role{margin:.55rem 0 1rem;padding-bottom:1rem;border-bottom:1px solid rgba(255,255,255,.18);font-size:1.08rem;font-weight:600;color:#d7efe4}
+.owner-lead{margin:0 0 1.1rem;color:#e6efe9;font-size:1.04rem;line-height:1.65;max-width:58ch}
+.owner-points{list-style:none;margin:0 0 1.4rem;padding:0;display:grid;gap:.6rem}
+.owner-points li{display:flex;align-items:flex-start;gap:.7rem;font-size:.98rem;line-height:1.45;color:#f2f7f4}
+.owner-points .ic{flex:none;width:20px;height:20px;margin-top:.1rem;color:#7fd3ae}
 .owner-cta{display:flex;flex-wrap:wrap;gap:.6rem}
-.owner-card--compact{grid-template-columns:118px 1fr;gap:1.1rem;padding:1rem 1.2rem;align-items:center}
-.owner-card--compact .owner-photo{max-height:none;align-self:center;border-radius:18px}
-.owner-card--compact .owner-body h2{font-size:clamp(1.08rem,2.2vw,1.35rem);margin-bottom:.4rem}
-.owner-card--compact .owner-lead{font-size:.94rem;margin-bottom:.8rem}
+.owner-card .btn-primary{background:#fff;color:#0c4a33;border-color:#fff}
+.owner-card .btn-primary:hover{background:#eaf5ef}
+.owner-card .btn-secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.owner-card .btn-secondary:hover{background:rgba(255,255,255,.1)}
+.owner-card--compact{grid-template-columns:128px 1fr;gap:1.2rem;padding:1.1rem 1.3rem;align-items:center}
+.owner-card--compact .owner-photo{max-height:none;align-self:center}
+.owner-card--compact .owner-name{font-size:clamp(1.5rem,3.2vw,2rem)}
+.owner-card--compact .owner-pre{font-size:.74rem;margin-bottom:.3rem}
+.owner-card--compact .owner-role{margin:.35rem 0 .7rem;padding-bottom:.7rem;font-size:.96rem}
+.owner-card--compact .owner-lead{font-size:.95rem;margin-bottom:.9rem}
 .owner-section--compact{padding-top:1.2rem;padding-bottom:.4rem}
 @media (width<=720px){
-  .owner-card{grid-template-columns:1fr;text-align:left}
-  .owner-photo{max-height:340px;aspect-ratio:auto;height:320px}
-  .owner-photo img{object-position:50% 18%}
+  .owner-card{grid-template-columns:1fr;gap:1.2rem}
+  .owner-photo{aspect-ratio:auto;height:320px;max-height:340px}
+  .owner-photo img{object-position:50% 16%}
   .owner-cta .btn{flex:1 1 100%;justify-content:center}
-  .owner-card--compact{grid-template-columns:84px 1fr;gap:.8rem;padding:.9rem}
-  .owner-card--compact .owner-photo{height:auto;aspect-ratio:4/5;max-height:none}
+  .owner-card--compact{grid-template-columns:92px 1fr;gap:.9rem;padding:1rem}
+  .owner-card--compact .owner-photo{height:auto;aspect-ratio:4/5;max-height:none;align-self:start}
   .owner-card--compact .owner-lead{font-size:.9rem}
 }
 /* плавное появление при прокрутке: класс ставит скрипт, без скрипта всё видно */
@@ -31,7 +39,7 @@
 @media (hover:hover){
   .doc-card,.svc-link,.benefit-card,.process-step,.service-card,.hero-price,.channel-btn,.owner-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
   .doc-card:hover,.svc-link:hover,.benefit-card:hover,.process-step:hover,.service-card:hover,.hero-price:hover,a.channel-btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(12,122,82,.14);border-color:#a9d4bf}
-  .owner-card:hover{box-shadow:0 18px 44px rgba(12,122,82,.15)}
+  
   .btn{transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
   .btn:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(12,122,82,.18)}
 }
