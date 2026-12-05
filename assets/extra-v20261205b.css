@@ -1,4 +1,4 @@
-/* 2026-12-05: блок «Вашей заявкой занимается Александр Задорин» и лёгкие эффекты */
+/* 2026-12-05: блок «Вашей заявкой занимается Александр» и лёгкие эффекты */
 .owner-section{padding-top:clamp(2.2rem,5vw,3.5rem);padding-bottom:clamp(1.2rem,3vw,2rem)}
 .owner-card{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(1.2rem,3.5vw,2.8rem);align-items:center;padding:clamp(1rem,2.4vw,1.8rem);border:1px solid #bfe0cf;border-radius:calc(var(--radius) + 6px);background:linear-gradient(120deg,#e7f6ee 0%,#f7fcf9 70%);box-shadow:0 14px 36px rgba(12,122,82,.10)}
 .owner-photo{margin:0;border-radius:var(--radius);overflow:hidden;background:linear-gradient(180deg,#eaf6f0 0%,#d8eee3 100%);border:1px solid #cfe6da;line-height:0;aspect-ratio:4/5;align-self:stretch;max-height:430px}
