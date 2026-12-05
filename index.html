@@ -60,6 +60,7 @@
     <link rel="stylesheet" href="/assets/extra-v20261125e.css">
     <link rel="stylesheet" href="/assets/extra-v20261129a.css">
     <link rel="stylesheet" href="/assets/extra-v20261130a.css">
+    <link rel="stylesheet" href="/assets/extra-v20261205a.css">
     <script type="module" src="/assets/extra-v20261125a.js"></script>
   </head>
   <body>
@@ -107,6 +108,26 @@
     </header>
 
     <main>
+
+      <!-- ДЕКАБРЬСКИЙ БЛОК (временный). Убрать после 31.12.2026: удалить эту секцию #dec-banner, скрипт под ней
+           и стили .dec-banner в assets/extra-v20261205a.css. Пока не удалён, сам скрывается скриптом 1 января 2027 (Самара). -->
+      <section class="dec-banner" id="dec-banner" aria-label="Предложение до конца года">
+        <div class="container dec-banner-inner">
+          <span class="dec-banner-ic" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg></span>
+          <div class="dec-banner-text">
+            <p class="dec-banner-eyebrow">Конец года</p>
+            <h2>Спишем и вывезем технику до конца года — документы для бухгалтерии вовремя</h2>
+          </div>
+          <div class="dec-banner-cta">
+            <a class="btn btn-primary" href="#contacts">Оставить заявку</a>
+            <a class="btn btn-secondary" data-phone-link href="tel:+79371825000"><span data-phone-display>+7 (937) 182-50-00</span></a>
+          </div>
+        </div>
+      </section>
+      <script>(function(){var b=document.getElementById('dec-banner');if(b&&Date.now()>=Date.UTC(2026,11,31,20,0,0)){b.hidden=true;}})();</script>
+
+
+
       <section class="hero" id="hero">
         <div class="container hero-grid">
           
@@ -247,6 +268,7 @@
             <h3 class="svc-links-title">Подробно об услугах</h3>
             <ul class="svc-links-grid"><li><a class="glass svc-link" href="/spisanie-orgtehniki/"><span class="doc-ic" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-file-text"/></svg></span><span class="svc-link-t">Списание оргтехники для бюджетных учреждений</span><span class="svc-link-arr" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span></a></li><li><a class="glass svc-link" href="/utilizaciya-kompyuterov/"><span class="doc-ic" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-recycle"/></svg></span><span class="svc-link-t">Утилизация компьютеров и оргтехники</span><span class="svc-link-arr" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span></a></li><li><a class="glass svc-link" href="/akt-tehnicheskogo-sostoyaniya/"><span class="doc-ic" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-file-check"/></svg></span><span class="svc-link-t">Акт технического состояния для списания</span><span class="svc-link-arr" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span></a></li><li><a class="glass svc-link" href="/utilizaciya-kondicionerov-i-tehniki/"><span class="doc-ic" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-leaf"/></svg></span><span class="svc-link-t">Утилизация кондиционеров и бытовой техники</span><span class="svc-link-arr" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span></a></li><li><a class="glass svc-link" href="/vyvoz-i-utilizaciya-mebeli/"><span class="doc-ic" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg></span><span class="svc-link-t">Вывоз и утилизация офисной мебели</span><span class="svc-link-arr" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span></a></li></ul>
           </nav>
+          <p class="svc-geo" id="geo"><b>Работаем по области:</b> <a href="/utilizaciya-orgtehniki-tolyatti/">Тольятти</a>, <a href="/utilizaciya-orgtehniki-syzran/">Сызрань</a>, <a href="/utilizaciya-orgtehniki-novokujbyshevsk/">Новокуйбышевск</a>, <a href="/utilizaciya-orgtehniki-chapaevsk/">Чапаевск</a>. <a href="/uslugi/">Все услуги и направления →</a></p>
         </div>
       </section>
 
@@ -330,6 +352,22 @@
           </p>
         </div>
       </section>
+
+
+
+
+      <!-- «Наши вывозы»: секция скрыта, пока в assets/gallery/gallery.json пусто. Фото добавляет www-tools/add_gallery.py -->
+      <section class="section" id="gallery" hidden>
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Наши вывозы</p>
+            <h2>Как мы работаем на объектах</h2>
+            <p class="section-lead">Фотографии с реальных вывозов техники и мебели.</p>
+          </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+      <script src="/assets/gallery-v20261205a.js" defer></script>
 
       <section class="section" id="benefits">
         <div class="container">
@@ -571,6 +609,7 @@
           <p class="legal-line" id="legal-line" hidden></p>
           <p class="legal-line"><a href="/stati/" style="text-decoration:underline">Статьи</a> · <a href="/privacy.html" style="text-decoration:underline">Политика конфиденциальности</a></p>
         </div>
+        <nav class="footer-services" aria-label="Услуги"><strong>Услуги</strong><ul><li><a href="/spisanie-orgtehniki/">Списание оргтехники для бюджетных учреждений</a></li><li><a href="/utilizaciya-kompyuterov/">Утилизация компьютеров и оргтехники</a></li><li><a href="/akt-tehnicheskogo-sostoyaniya/">Акт технического состояния для списания</a></li><li><a href="/utilizaciya-kondicionerov-i-tehniki/">Утилизация кондиционеров и бытовой техники</a></li><li><a href="/vyvoz-i-utilizaciya-mebeli/">Вывоз и утилизация офисной мебели</a></li><li><a href="/utilizaciya-printerov-i-mfu/">Утилизация принтеров и МФУ</a></li><li><a href="/utilizaciya-kartridzhej/">Утилизация картриджей</a></li><li><a href="/utilizaciya-monitorov/">Утилизация мониторов</a></li><li><a href="/utilizaciya-serverov-i-setevogo-oborudovaniya/">Утилизация серверов и сетевого оборудования</a></li><li><a href="/utilizaciya-noutbukov/">Утилизация ноутбуков</a></li><li><a href="/utilizaciya-holodilnikov-i-bytovoj-tehniki/">Утилизация холодильников и бытовой техники</a></li><li><a href="/utilizaciya-medicinskogo-oborudovaniya/">Утилизация медицинского оборудования</a></li><li><a href="/spisanie-osnovnyh-sredstv/">Списание основных средств</a></li><li><a href="/spisanie-tehniki-dlya-shkol-i-detskih-sadov/">Для школ и детских садов</a></li><li><a href="/spisanie-tehniki-dlya-bolnic-i-poliklinik/">Для больниц и поликлиник</a></li><li><a href="/spisanie-tehniki-dlya-administracij/">Для администраций и госучреждений</a></li><li><a href="/spisanie-tehniki-dlya-vuzov-i-kolledzhej/">Для вузов и колледжей</a></li><li><a href="/utilizaciya-orgtehniki-tolyatti/">Утилизация техники в Тольятти</a></li><li><a href="/utilizaciya-orgtehniki-syzran/">Утилизация техники в Сызрани</a></li><li><a href="/utilizaciya-orgtehniki-novokujbyshevsk/">Утилизация техники в Новокуйбышевске</a></li><li><a href="/utilizaciya-orgtehniki-chapaevsk/">Утилизация техники в Чапаевске</a></li><li><a href="/stati/">Статьи</a></li><li><a href="/uslugi/"><b>Все услуги</b></a></li></ul></nav>
         <p class="footer-note">
           © <span id="year">2018</span> <span data-brand>ВЕГА</span>
         </p>
