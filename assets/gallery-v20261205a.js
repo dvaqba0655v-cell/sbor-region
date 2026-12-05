@@ -1,7 +1,7 @@
 /* Галерея «Наши вывозы»: читает /assets/gallery/gallery.json; пока список пуст, секция скрыта. */
 (function () {
   var sec = document.getElementById('gallery'), grid = document.getElementById('gallery-grid');
-  if (!sec || !grid) return;
+  if (!sec || !grid || grid.children.length) return;
   fetch('/assets/gallery/gallery.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
     if (!Array.isArray(list) || !list.length) return;
     list.forEach(function (it) {
