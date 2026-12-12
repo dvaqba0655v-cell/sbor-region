@@ -1,0 +1,9 @@
+/* 2026-12-12: ребрендинг — Сбор Регион */
+.lacq--sm{--lm:url(/assets/logo-sbor-region-sm.svg)}
+.lacq--lg{--lm:url(/assets/logo-sbor-region-lg-v9.svg)}
+.logo-words{display:flex;flex-direction:column;justify-content:center;min-width:0;line-height:1.1}
+.logo-words .logo-text{white-space:nowrap}
+.logo-sub{display:none;margin-top:.15rem;max-width:9.6rem;font-family:var(--font-body);font-size:.62rem;line-height:1.18;font-weight:600;letter-spacing:.005em;color:var(--text-muted)}
+@media (min-width:1200px){.logo-sub{display:block}}
+.footer-sub{margin:0 0 .15rem}
+@media (min-width:1200px){.nav a{white-space:nowrap}.header-hours{white-space:nowrap}}
