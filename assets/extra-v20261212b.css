@@ -33,3 +33,4 @@
 @media (max-width:420px){.promo-pop__card{padding:1.3rem 1rem 1.1rem}.promo-pop__links a{font-size:.82rem}}
 @media (max-height:620px){.promo-pop__brand{margin-bottom:.5rem}.promo-pop__title{margin:.5rem 0 .3rem}.promo-pop__price{margin-bottom:.5rem}}
 @media (prefers-reduced-motion:reduce){.promo-pop,.promo-pop__card{transition:none}}
+@media (max-width:480px){.promo-pop__links{grid-template-columns:1fr}.promo-pop__links a{font-size:.95rem}}
