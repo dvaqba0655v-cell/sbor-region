@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Техническая проверка формы</title><style>body{max-width:560px;margin:40px auto;padding:20px;font:16px/1.5 system-ui,sans-serif;color:#173b39}form{display:grid;gap:12px}label{display:block}input:not([type=checkbox]),textarea{box-sizing:border-box;width:100%;padding:10px;margin:4px 0;border:1px solid #8aa8a6;border-radius:6px}input[hidden]{display:none}button{background:#173b39;color:white;padding:13px;border:0;border-radius:8px;font:inherit}</style></head><body><h1>Техническая проверка формы</h1><p>Служебная страница проверки новой формы. Не предназначена для реальных обращений.</p><form id="quick-lead" class="quick-lead" method="POST" action="https://formsubmit.co/sborregion@yandex.ru" enctype="multipart/form-data" autocomplete="on">
+<input type="hidden" name="_subject" id="lead-subject" value="ТЕСТ SR27-20261227 — проверка доставки, не заказ"><input type="hidden" name="_next" value="https://sbor-region.ru/assets/sr27-form-check-20261227.html?sent=1"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+
+<div class="quick-grid"><label>Организация<input name="org" id="lead-org" required maxlength="180" placeholder="Название организации"></label>
+<label>Телефон или e-mail<input name="contact" id="lead-contact" required maxlength="160" placeholder="+7 (___) ___-__-__ или email"></label></div>
+<label>Комментарий к запросу<textarea rows="3" name="comment" id="lead-comment" maxlength="16000" placeholder="Количество техники, адрес объекта, требования к документам"></textarea></label>
+<label class="file-label">Перечень, ТЗ или фото<input name="attachment" id="lead-files" type="file" accept=".xlsx,.xls,.csv,.doc,.docx,.odt,.ods,.pdf,.png,.jpg,.jpeg,.heic,.webp,.txt"></label>
+<p class="fine">Один файл до 10 МБ. Несколько файлов или более крупные документы отправьте на e-mail или в мессенджер.</p>
+<label class="lead-confirm"><input type="checkbox" name="consent" required> Согласен с <a href="/privacy.html" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</label>
+<button type="submit" class="btn primary">Отправить заявку</button>
+<p id="lead-result" role="status" aria-live="polite"></p>
+</form></body></html>
