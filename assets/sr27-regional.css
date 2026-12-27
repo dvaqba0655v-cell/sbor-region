@@ -1,0 +1,85 @@
+@font-face{font-family:Manrope;src:url("/assets/sr27-manrope-cyrillic-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0400-052F,U+2116}@font-face{font-family:Manrope;src:url("/assets/sr27-manrope-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}*{box-sizing:border-box}body{margin:0;color:#142e40;background:#f2f7f6;font:16px/1.65 Manrope,Segoe UI,Arial,sans-serif}a{color:inherit;text-underline-offset:3px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(5vw,20px);background:#173b39;color:#fff}header nav,footer{display:flex;gap:24px;flex-wrap:wrap}.brand{display:flex;gap:10px;align-items:center;text-decoration:none}.brand img{width:46px;height:auto}main{max-width:1220px;margin:auto;padding:40px 24px}.region-hero{display:grid;grid-template-columns:1.55fr 1fr;gap:42px;padding:55px 45px;background:linear-gradient(125deg,#d9eee9,#e7eefb);border:1px solid #bcd4d7;border-radius:20px}.crumb{font-size:14px;color:#22645d}h1{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.04em;margin:20px 0}.region-hero aside{background:#193e49;color:#f5fbfb;border-radius:14px;padding:26px;align-self:start}.region-hero aside b{font-size:21px}hr{border:0;border-top:1px solid #569091}.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.buttons a{display:inline-block;text-decoration:none;border-radius:9px;padding:11px 16px;font-weight:700}.primary{background:#165d54;color:#fff}.secondary{border:1px solid #699e96;color:#15554d}.region-body{display:grid;grid-template-columns:1.45fr 1fr;gap:40px;padding:38px 8px}h2{font-size:25px;line-height:1.25;letter-spacing:-.025em}.region-body aside{background:#fff;border:1px solid #c8dbda;border-radius:14px;padding:20px 24px;align-self:start}.other{border-top:1px solid #b5cecc;padding:20px 0}.other div{display:flex;flex-wrap:wrap;gap:12px}.other a{padding:9px 14px;background:white;border:1px solid #b5cecc;text-decoration:none;border-radius:8px}a:focus-visible,button:focus-visible{outline:2px solid #248574;outline-offset:3px}@media(max-width:720px){header{flex-wrap:wrap;gap:10px}header nav{gap:14px;font-size:13px}main{padding:20px 15px}.region-hero,.region-body{grid-template-columns:1fr;padding:20px;gap:20px}.region-body{padding:24px 0}.buttons a{width:100%;text-align:center}footer{font-size:13px}}
+
+/* Compact, independent contact controls shared by the homepage and regional pages. */
+.messenger-dock {
+  position: fixed;
+  inset: auto max(18px, env(safe-area-inset-right)) max(22px, env(safe-area-inset-bottom)) auto;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
+  pointer-events: none;
+}
+.messenger-dock a {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 17px;
+  text-decoration: none;
+  color: #fff;
+  isolation: isolate;
+  pointer-events: auto;
+  border: 1px solid rgba(255,255,255,.55);
+  box-shadow: inset 0 1px 5px rgba(255,255,255,.48), inset 0 -7px 16px rgba(16,54,94,.22), 0 5px 16px rgba(22,51,61,.19);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.messenger-dock .messenger-max {
+  background: radial-gradient(ellipse at 32% 14%, #a8c8ff 0%, #7373ed 34%, #5345c8 82%);
+}
+.messenger-dock .messenger-telegram {
+  background: radial-gradient(ellipse at 28% 10%, #81d9ff 0%, #2c9ad0 43%, #0879b8 100%);
+}
+.messenger-dock svg { width: 28px; height: 28px; display: block; opacity: 1; }
+.messenger-dock a::after {
+  content: attr(data-label);
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translate(4px,-50%);
+  color: #163d3b;
+  background: #f9fdfc;
+  border: 1px solid #c1d9d4;
+  border-radius: 9px;
+  padding: 6px 10px;
+  font: 650 13px/1.4 Manrope,"Segoe UI",Arial,sans-serif;
+  white-space: nowrap;
+  box-shadow: 0 3px 14px #143f3320;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .16s ease, transform .16s ease;
+}
+.messenger-dock a:focus-visible { outline: 3px solid #153f3e; outline-offset: 3px; }
+@media (hover: hover) {
+  .messenger-dock a:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 10px #ffffff90,inset 0 -8px 17px #163c702d,0 6px 20px #204a5c3b;
+  }
+  .messenger-dock a:hover::after { opacity: 1; transform: translate(0,-50%); }
+}
+.messenger-dock a:focus-visible::after { opacity: 1; transform: translate(0,-50%); }
+@media (max-width: 720px) {
+  .messenger-dock {
+    flex-direction: row;
+    gap: 7px;
+    right: max(10px, env(safe-area-inset-right));
+    bottom: max(10px, env(safe-area-inset-bottom));
+    padding: 5px;
+    background: #f9fdfcdd;
+    border: 1px solid #cadeda;
+    border-radius: 19px;
+    box-shadow: 0 4px 16px #163d3b23;
+    backdrop-filter: blur(8px);
+  }
+  .messenger-dock a { width: 46px; height: 46px; min-width: 46px; border-radius: 13px; }
+  .messenger-dock svg { width: 25px; height: 25px; }
+  .messenger-dock a::after { right: 0; top: auto; bottom: calc(100% + 12px); transform: translateY(3px); }
+  .messenger-dock a:focus-visible::after { transform: none; }
+  body:has(.messenger-dock) { padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+}
+body:has(dialog[open]) .messenger-dock { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { .messenger-dock a,.messenger-dock a::after { transition: none; } }
+@media print { .messenger-dock { display: none !important; } body:has(.messenger-dock) { padding-bottom: 0; } }
