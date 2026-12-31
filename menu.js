@@ -1,0 +1,1 @@
+const menu=document.querySelector('#menu'),nav=document.querySelector('nav');menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open'))menu.click()})
