@@ -1,0 +1,18 @@
+/* Direct contact: compact, non-modal, never blocks the request form. */
+.direct-contact,.contact-prompt{font-family:Onest,Manrope,Arial,sans-serif;box-sizing:border-box}
+.direct-contact{position:fixed;right:18px;bottom:22px;z-index:16;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.direct-contact a,.prompt-actions a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:8px 14px;border:1px solid #d3e2df;border-radius:14px;background:#fff;color:#173b36;font-size:15px;line-height:1.2;font-weight:650;text-decoration:none;box-shadow:0 4px 18px #133d3020;transition:box-shadow .2s,transform .2s}
+.direct-contact a{width:112px}.direct-contact a:hover,.prompt-actions a:hover{transform:translateY(-2px);box-shadow:0 6px 20px #133d302e}
+.max-brand{width:26px;height:26px;object-fit:contain;display:inline-block;flex:none}.mail-icon{width:24px;height:24px;flex:none;color:#17694e}
+.footer-max{display:inline-flex!important;align-items:center;gap:8px}
+.contact-prompt[hidden]{display:none!important}.contact-prompt{position:fixed;z-index:17;right:18px;bottom:136px;width:min(365px,calc(100vw - 36px));padding:21px;border-radius:22px;border:1px solid #d3e3da;background:#fff;box-shadow:0 16px 54px #102f3033;color:#193b32;animation:contact-in .3s ease-out}
+.prompt-close{position:absolute;top:10px;right:10px;color:#51665f;background:transparent;display:grid;place-items:center;min-width:40px;min-height:40px;border:0;border-radius:50%;font:400 27px/1 Arial;cursor:pointer;padding:0;box-shadow:none}.prompt-close:hover{background:#edf4f0;color:#153a2d}
+.prompt-person{display:flex;align-items:center;gap:10px;margin-bottom:16px;padding-right:30px}.prompt-avatar{display:grid;place-items:center;width:42px;height:42px;background:#e6f4eb;border-radius:13px;flex:none}.prompt-person strong,.prompt-person small{display:block}.prompt-person strong{font-size:15px;font-weight:700;line-height:1.35}.prompt-person small{font-size:13px;color:#5a7369}
+.contact-prompt h2{color:#193b32;font-size:clamp(21px,5vw,25px);line-height:1.12;letter-spacing:-.04em;margin:0 0 10px;font-weight:750}.contact-prompt p{color:#4b655d;font-size:15px;line-height:1.5;margin:0 0 17px}.prompt-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.prompt-actions a{box-shadow:none;min-height:50px}.prompt-actions .contact-max{border-color:#d6d5f8;background:#f7f6ff}.prompt-actions .contact-mail{background:#f0f8f3}
+.direct-contact a:focus-visible,.prompt-actions a:focus-visible,.prompt-close:focus-visible{outline:3px solid #2a83c7;outline-offset:3px}
+body:has(dialog[open]) .direct-contact,body:has(dialog[open]) .contact-prompt{visibility:hidden;pointer-events:none}
+@keyframes contact-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.direct-contact{left:0;right:0;bottom:0;flex-direction:row;align-items:center;justify-content:center;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:#fffffff5;border-top:1px solid #d5e5dd;backdrop-filter:blur(12px)}.direct-contact a{width:min(46%,240px);min-height:44px;padding:7px 10px;box-shadow:none}.contact-prompt{right:12px;bottom:calc(76px + env(safe-area-inset-bottom));width:min(365px,calc(100vw - 24px));padding:18px}.contact-prompt p{font-size:15px}.prompt-person{margin-bottom:13px}body:not(.home) main{padding-bottom:70px}html{scroll-padding-bottom:83px}}
+@media(max-height:500px){.contact-prompt{max-height:calc(100dvh - 90px);overflow:auto}}
+@media(prefers-reduced-motion:reduce){.contact-prompt{animation:none}.direct-contact a,.prompt-actions a{transition:none}}
+@media print{.direct-contact,.contact-prompt{display:none!important}}
