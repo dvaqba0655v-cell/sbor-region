@@ -16,7 +16,7 @@ jobs:
           set -euo pipefail
           test "$GITHUB_REF_NAME" = 'kontur-pro-release-20270101'
           echo '48d9069902edfd37c060d1d2a5b4324294487ab27823b97ed22a50b9ff70b4  sbor-kontur-release-files.tar.gz' | sha256sum -c -
-          test "$(tar -tzf sbor-kontur-release-files.tar.gz | wc -l)" -eq 87
+          test "$(tar -tzf sbor-kontur-release-files.tar.gz | wc -l)" -eq 94
           tar -xzf sbor-kontur-release-files.tar.gz
           test "$(cat CNAME)" = 'sbor-region.ru'
           test "$(grep -o '<loc>' sitemap.xml | wc -l)" -eq 44
