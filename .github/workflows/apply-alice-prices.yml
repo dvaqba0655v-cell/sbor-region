@@ -1,0 +1,33 @@
+name: Apply verified price text corrections
+on:
+  push:
+    branches: [alice-prices-20270101]
+    paths: ['.github/workflows/apply-alice-prices.yml']
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and apply only approved files
+        shell: bash
+        run: |
+          echo "e808e0620fc1d4f5d2cc1d8840c97748868c129719974d38045530a6afdef15d  alice-price-20270101.tar.gz" | sha256sum --check
+          python3 - <<'PY2'
+          import tarfile, pathlib
+          allowed = set(["sitemap.xml","spisanie-osnovnyh-sredstv/index.html","spisanie-tehniki-dlya-administracij/index.html","spisanie-tehniki-dlya-bolnic-i-poliklinik/index.html","spisanie-tehniki-dlya-shkol-i-detskih-sadov/index.html","spisanie-tehniki-dlya-vuzov-i-kolledzhej/index.html","stati/akt-tehnicheskogo-sostoyaniya-dlya-spisaniya/index.html","stati/dokumenty-pri-utilizacii-orgtehniki/index.html","stati/index.html","stati/kak-spisat-kompyuter-i-orgtehniku-v-byudzhetnom-uchrezhdenii/index.html","stati/mozhno-li-vybrosit-orgtehniku-na-musorku/index.html","stati/spisanie-orgtehniki-po-44-fz-i-223-fz/index.html","stati/unichtozhenie-dannyh-pri-spisanii-kompyuterov/index.html","stati/utilizaciya-kondicionerov-i-mebeli-v-uchrezhdenii/index.html","utilizaciya-holodilnikov-i-bytovoj-tehniki/index.html","utilizaciya-kartridzhej/index.html","utilizaciya-kondicionerov-i-tehniki/index.html","utilizaciya-medicinskogo-oborudovaniya/index.html","utilizaciya-monitorov/index.html","utilizaciya-noutbukov/index.html","utilizaciya-orgtehniki-chapaevsk/index.html","utilizaciya-orgtehniki-novokujbyshevsk/index.html","utilizaciya-orgtehniki-syzran/index.html","utilizaciya-orgtehniki-tolyatti/index.html","utilizaciya-printerov-i-mfu/index.html","utilizaciya-serverov-i-setevogo-oborudovaniya/index.html","vyvoz-i-utilizaciya-mebeli/index.html"])
+          with tarfile.open('alice-price-20270101.tar.gz','r:gz') as archive:
+              names = [m.name for m in archive.getmembers()]
+              assert len(names)==len(allowed) and set(names)==allowed
+              for m in archive.getmembers():
+                  assert m.isfile()
+                  pathlib.Path(m.name).write_bytes(archive.extractfile(m).read())
+          PY2
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- sitemap.xml spisanie-osnovnyh-sredstv/index.html spisanie-tehniki-dlya-administracij/index.html spisanie-tehniki-dlya-bolnic-i-poliklinik/index.html spisanie-tehniki-dlya-shkol-i-detskih-sadov/index.html spisanie-tehniki-dlya-vuzov-i-kolledzhej/index.html stati/akt-tehnicheskogo-sostoyaniya-dlya-spisaniya/index.html stati/dokumenty-pri-utilizacii-orgtehniki/index.html stati/index.html stati/kak-spisat-kompyuter-i-orgtehniku-v-byudzhetnom-uchrezhdenii/index.html stati/mozhno-li-vybrosit-orgtehniku-na-musorku/index.html stati/spisanie-orgtehniki-po-44-fz-i-223-fz/index.html stati/unichtozhenie-dannyh-pri-spisanii-kompyuterov/index.html stati/utilizaciya-kondicionerov-i-mebeli-v-uchrezhdenii/index.html utilizaciya-holodilnikov-i-bytovoj-tehniki/index.html utilizaciya-kartridzhej/index.html utilizaciya-kondicionerov-i-tehniki/index.html utilizaciya-medicinskogo-oborudovaniya/index.html utilizaciya-monitorov/index.html utilizaciya-noutbukov/index.html utilizaciya-orgtehniki-chapaevsk/index.html utilizaciya-orgtehniki-novokujbyshevsk/index.html utilizaciya-orgtehniki-syzran/index.html utilizaciya-orgtehniki-tolyatti/index.html utilizaciya-printerov-i-mfu/index.html utilizaciya-serverov-i-setevogo-oborudovaniya/index.html vyvoz-i-utilizaciya-mebeli/index.html
+          git rm -- alice-price-20270101.tar.gz .github/workflows/apply-alice-prices.yml
+          git diff --cached --stat
+          git commit -m "Reconcile public price and licensing text"
+          git push origin HEAD:alice-prices-20270101
